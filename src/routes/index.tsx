@@ -35,7 +35,7 @@ export const Route = createFileRoute("/")({
           jobTitle: "Full Stack Developer",
           email: "mailto:pradeep205.com@gmail.com",
           telephone: "+91-93441 72966",
-          url: "https://vippradeep.github.io/portfolio-fullstack/",
+          url: "https://portfolio-fullstack-git-main-vippradeeps-projects.vercel.app/",
           sameAs: ["https://www.linkedin.com/in/mr-v-pradeep"],
           worksFor: {
             "@type": "Organization",

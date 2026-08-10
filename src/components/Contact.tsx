@@ -3,7 +3,7 @@ import { MagneticLink } from "./MagneticLink";
 
 const EMAIL = "pradeep205.com@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/mr-v-pradeep";
-const PORTFOLIO = "https://vippradeep.github.io/portfolio-fullstack/";
+const PORTFOLIO = "https://portfolio-fullstack-git-main-vippradeeps-projects.vercel.app/";
 const PHONE = "+91-93441 72966";
 
 export function Contact() {
